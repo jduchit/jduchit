@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Johana Duchi Tipán, Data Engineer">
+  <rect width="1200" height="300" fill="#EFEFF4"/>
+  <rect x="0" y="288" width="1200" height="12" fill="#B14BD1"/>
+  <!-- logo -->
+  <g transform="translate(-40,-92) scale(1.9)" fill="none" stroke="#16161D" stroke-width="13" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="72" y1="112" x2="72" y2="164"/>
+    <circle cx="72" cy="88" r="8.5" fill="#C94FD6" stroke="none"/>
+    <path d="M137.7 114 A30 30 0 1 1 112.3 114"/>
+    <line x1="125" y1="108" x2="125" y2="130" stroke-width="6"/>
+    <polyline points="176,168 208,106 240,168"/>
+  </g>
+  <!-- texto -->
+  <text x="560" y="140" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#16161D">Johana Duchi Tipán</text>
+  <text x="560" y="188" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#8B3FC8">Data Engineer · Cloud &amp; Data · AI &amp; Security</text>
+  <text x="560" y="232" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#6B6B7A">Computer Science Engineer · Minor in Data Analysis</text>
+</svg>
