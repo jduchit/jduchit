@@ -3,65 +3,83 @@
 </p>
 
 <p align="center">
-  <a href="#-español"><img src="https://img.shields.io/badge/🇪🇨_Español-7C3AED?style=for-the-badge" alt="Español"></a>
-  <a href="#-english"><img src="https://img.shields.io/badge/🇺🇸_English-16161D?style=for-the-badge" alt="English"></a>
-  <a href="https://www.linkedin.com/in/jduchit"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/jduchit"><img src="https://img.shields.io/badge/LinkedIn-Connect-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
----
+## About
 
-<a id="-español"></a>
-### 👋 Hola, soy Johana
+I'm a Computer Science Engineer from Ecuador with a minor in Data Analysis, working as a **Data Engineer**. Curiosity is what moves me: I love digging into how things work, I'll try my hand at almost anything, and when I don't know something, I read until I do.
 
-Ingeniera en Ciencias de la Computación con minor en Análisis de Datos, y actualmente **Data Engineer**. Construyo pipelines en la nube y tableros de BI, y estoy explorando **IA y seguridad**.
+I also like to automate. If a task takes 30 minutes, I'll happily spend a couple of hours building something so I never have to do it again.
 
-**🧰 Stack**
+## What I do
 
-<p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
-</p>
+**At work**<br>
+I work with data end to end: understanding it, cleaning it, and moving it through bronze, silver and gold layers into data marts and the data warehouse. From there I build models in Azure Analysis Services and Power BI, or go straight to Power BI, and serve them as dashboards. I do it on Azure, with pipelines in Azure Data Factory and Databricks and alerts that flag failures as they happen.
 
----
+**On my own time**<br>
+This is where the curiosity goes: AI agents and security. I've already worked with computer vision (Vision Transformers to assess post-earthquake structural damage), and I'm building on that.
 
-<a id="-english"></a>
-### 👋 Hi, I'm Johana
+**Before**<br>
+I started in research, working with cosmic-ray detector data and production networks built from administrative data. I also collaborated on PsychologyApp at USFQ, a PC and Oculus project with voice interaction through the OpenAI API, and used the same API to generate SQL from natural-language questions.
 
-Computer Science Engineer with a minor in Data Analysis, and currently a **Data Engineer**. I build cloud pipelines and BI dashboards, and I am exploring **AI and security**.
+## Highlights
 
-**🧰 Stack**
+- 🏆 1st place, Hackathon 2024 · Banco Internacional
+- 🎤 Speaker, AI Tinkerers Quito · 2024
+- 👩‍💻 Google–USFQ Women in Computer Science · 2023
 
-<p>
-  <img src="https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure">
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks">
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL">
-  <img src="https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white" alt="R">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
-  <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
-</p>
+## Stack
+
+**Data engineering**<br>
+<img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure">
+<img src="https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white" alt="Databricks">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" alt="SQL">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI">
+
+**AI**<br>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API">
+
+**Exploring**<br>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="GCP">
+<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=flat-square" alt="AI Agents">
+<img src="https://img.shields.io/badge/Security-16161D?style=flat-square" alt="Security">
+
+<details>
+<summary><b>Leer en español</b></summary>
+
+<br>
+
+### Sobre mí
+
+Soy ingeniera en Ciencias de la Computación ecuatoriana, con minor en Análisis de Datos, y trabajo como **Data Engineer**. Lo que me mueve es la curiosidad: me encanta investigar cómo funcionan las cosas, le hago a casi todo y lo que no sé, lo leo hasta aprenderlo.
+
+También me gusta automatizar. Si una tarea toma 30 minutos, con gusto invierto un par de horas en construir algo para no tener que hacerla nunca más.
+
+### Qué hago
+
+**En el trabajo**<br>
+Trabajo con los datos de punta a punta: entenderlos, limpiarlos y moverlos por las capas bronce, plata y oro hasta los data marts y el data warehouse. De ahí armo modelos en Azure Analysis Services y Power BI, o voy directo a Power BI, y los entrego como dashboards. Lo hago sobre Azure, con pipelines en Azure Data Factory y Databricks y alertas que avisan cuando algo falla.
+
+**En mi tiempo libre**<br>
+Aquí se va la curiosidad: agentes de IA y seguridad. Ya trabajé con visión computacional (Vision Transformers para evaluar daño estructural post-sísmico) y sigo construyendo sobre eso.
+
+**Antes**<br>
+Empecé en investigación, con datos de detectores de rayos cósmicos y redes de producción construidas con datos administrativos. También colaboré en PsychologyApp en la USFQ, un proyecto para PC y Oculus con interacción por voz a través de la API de OpenAI, y usé esa misma API para generar SQL a partir de preguntas en lenguaje natural.
+
+### Reconocimientos
+
+- 🏆 1er lugar, Hackathon 2024 · Banco Internacional
+- 🎤 Ponente, AI Tinkerers Quito · 2024
+- 👩‍💻 Google–USFQ Women in Computer Science · 2023
+
+</details>
 
 ---
 
 <p align="center">
-  <sub>📍 Quito, Ecuador · ✉️ johanadbt@gmail.com</sub>
+  <sub>Quito, Ecuador</sub>
 </p>
